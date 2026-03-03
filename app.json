@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "AI Travel Assistant",
+    "slug": "ai-travel-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {"supportsTablet": true},
+    "android": {},
+    "extra": {
+      "supabaseUrl": "${SUPABASE_URL}",
+      "supabaseAnonKey": "${SUPABASE_ANON_KEY}",
+      "chatFunctionUrl": "${CHAT_FUNCTION_URL}"
+    }
+  }
+}
